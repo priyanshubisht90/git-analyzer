@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git Analyzer Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Git Analyzer</h1>
+    <input type="text" id="repoInput" placeholder="Enter GitHub username or repo..." />
+    <button id="analyzeBtn">Analyze</button>
+  </header>
+
+  <main>
+    <section id="stats">
+      <div class="card">
+        <h2>Commits</h2>
+        <p id="commitCount">-</p>
+      </div>
+      <div class="card">
+        <h2>Branches</h2>
+        <p id="branchCount">-</p>
+      </div>
+      <div class="card">
+        <h2>Contributors</h2>
+        <p id="contribCount">-</p>
+      </div>
+    </section>
+
+    <section id="chart">
+      <h2>Commit Activity (Sample)</h2>
+      <canvas id="commitChart"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Git Analyzer Pro</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
